@@ -8,6 +8,8 @@
 | CalendarSerializer | Calendar | Long |
 | FileSerializer | File | String |
 | UriSerializer | Uri |  String  |
+| JSONObjectSerializer | Uri |  String  |
+| JSONArraySerializer | Uri |  String  |
 
 Modelの作成時に、Deserializeの型のフィールドを定義することで使用することができます。
 
