@@ -3,13 +3,13 @@
 <dependency>
     <groupId>com.github.operando</groupId>
     <artifactId>garum</artifactId>
-    <version>0.0.3</version>
+    <version>0.1.0</version>
 </dependency>
 ```
 
 or Gradle:
 ```groovy
-compile 'com.github.operando:garum:0.0.3'
+compile 'com.github.operando:garum:0.1.0'
 ```
 
 [1]: https://search.maven.org/remote_content?g=com.github.operando&a=garum&v=LATEST
