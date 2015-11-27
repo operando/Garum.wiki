@@ -20,7 +20,10 @@ public class SamplePref extends PrefModel {
 
 * [Context.MODE_PRIVATE](http://developer.android.com/reference/android/content/Context.html#MODE_PRIVATE) -> Pref.MODE.MODE_PRIVATE
 
-以下のModeは**API Level 17から非推奨**なので、サポートしていません。
+以下のModeは**非推奨**なので、サポートしていません。
 
-* [MODE_WORLD_READABLE](http://developer.android.com/reference/android/content/Context.html#MODE_WORLD_READABLE)
-* [MODE_WORLD_WRITEABLE](http://developer.android.com/reference/android/content/Context.html#MODE_WORLD_WRITEABLE)
+* **API Level 17から非推奨**
+ * [MODE_WORLD_READABLE](http://developer.android.com/reference/android/content/Context.html#MODE_WORLD_READABLE)
+ * [MODE_WORLD_WRITEABLE](http://developer.android.com/reference/android/content/Context.html#MODE_WORLD_WRITEABLE)
+* **API Level 23から非推奨**
+ * [MODE_MULTI_PROCESS](http://developer.android.com/intl/ja/reference/android/content/Context.html#MODE_MULTI_PROCESS)
